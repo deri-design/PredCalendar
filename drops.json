@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-11-30 12:52:24 (CEST)",
+    "last_updated": "2026-12-01 01:51:17 (CEST)",
     "active": true,
     "campaigns": [
         {
@@ -13,29 +13,14 @@
                     "minutes": 1800
                 },
                 {
-                    "name": "Ion Loot Core",
-                    "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/3d23d56e-1719-4fff-a001-c16c7e9f923f.png",
-                    "minutes": 60
-                },
-                {
                     "name": "PCC Winter Icon",
                     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/31236e27-1699-4815-a21f-c2f8783ccef8.png",
                     "minutes": 60
                 },
                 {
-                    "name": "Kaelen Icon",
-                    "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/4a122261-61ef-4c28-a3ba-a5ee18e58dcf.png",
-                    "minutes": 120
-                },
-                {
                     "name": "Quantum Loot Core",
                     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/524953d6-ade9-4ad3-8f65-2120682a44f3.png",
                     "minutes": 120
-                },
-                {
-                    "name": "Kaelen Banner",
-                    "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/3ce24a5e-6944-405f-a66a-4b8388382b7c.png",
-                    "minutes": 180
                 },
                 {
                     "name": "Melody Overhead Emote",
@@ -46,11 +31,6 @@
                     "name": "Skill Issue OHE",
                     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/a4982381-a174-4c0c-b3b8-c469df37e67d.png",
                     "minutes": 360
-                },
-                {
-                    "name": "Kaelen Variant",
-                    "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/eef3f121-b158-410d-900b-76e7e008acd9.png",
-                    "minutes": 600
                 },
                 {
                     "name": "Victorious Core",
